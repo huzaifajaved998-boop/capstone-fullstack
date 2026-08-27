@@ -1,0 +1,136 @@
+.admin-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc, #e0f2fe);
+  color: #0f172a;
+  padding-bottom: 50px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 7%;
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.admin-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+}
+
+.admin-logout {
+  border: none;
+  background: #ef4444;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-logout:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+.admin-content {
+  width: 86%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.admin-welcome {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.admin-welcome h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.admin-welcome p {
+  margin: 0;
+  color: #64748b;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.admin-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  transition: 0.3s;
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.13);
+}
+
+.admin-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.admin-card h3 {
+  margin: 0 0 10px;
+  font-size: 21px;
+}
+
+.admin-card p {
+  color: #64748b;
+  line-height: 1.6;
+  min-height: 50px;
+}
+
+.admin-card button {
+  border: none;
+  background: #0f766e;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-card button:hover {
+  background: #115e59;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+  .admin-header {
+    padding: 20px;
+  }
+
+  .admin-header h1 {
+    font-size: 24px;
+  }
+
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-content {
+    width: 90%;
+  }
+}
