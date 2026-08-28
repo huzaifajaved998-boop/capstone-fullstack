@@ -6,6 +6,7 @@ import Projects from "./pages/Project";
 import Skills from "./pages/Skills";
 import Admin from "./pages/Admin";
 import ThemeToggle from "./components/ThemeToggle";
+import Queue from "./pages/Queue";
 
 function App() {
   const path = window.location.pathname;
@@ -24,6 +25,8 @@ function App() {
     page = <Skills />;
   } else if (path === "/admin") {
     page = <Admin />;
+  } else if (path === "/queue") {
+    page = <Queue />;
   } else {
     page = <Login />;
   }
