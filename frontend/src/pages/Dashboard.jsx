@@ -19,6 +19,10 @@ function Dashboard() {
     window.location.href = "/skills";
   };
 
+  const handleQueue = () => {
+    window.location.href = "/queue";
+  };
+
   return (
     <div className="dashboard">
 
@@ -77,6 +81,18 @@ function Dashboard() {
 
             <button onClick={handleSkills}>
               View Skills
+            </button>
+          </div>
+
+          {/* Queue Management */}
+          <div className="dashboard-card">
+            <h3>🎫 Queue Management</h3>
+            <p>
+              Manage tickets, queue status and real-time customers.
+            </p>
+
+            <button onClick={handleQueue}>
+              Open Queue
             </button>
           </div>
 
