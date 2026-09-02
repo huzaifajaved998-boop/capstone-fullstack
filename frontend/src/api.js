@@ -1,6 +1,6 @@
 import { supabase } from "./supabase";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://portfolio-cms-production-f2d5.up.railway.app";
 
 async function getAuthHeaders() {
   const {

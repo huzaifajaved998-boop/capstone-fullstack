@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { io } from "socket.io-client";
 
 const API_URL =
-  import.meta.env.VITE_API_URL || "http://localhost:5000";
+  import.meta.env.VITE_API_URL || "http://portfolio-cms-production-f2d5.up.railway.app";
 
 function Queue() {
   const [name, setName] = useState("");
